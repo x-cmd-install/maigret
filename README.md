@@ -48,37 +48,28 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 41,529 · **Forks**: 3,385 · **Open issues**: 1,695 · **Contributors**: 99
+- **Stars**: 41,559 · **Forks**: 3,393 · **Open issues**: 1,696 · **Contributors**: 100
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 1456 · **Open PRs**: 60 · **Closed issues**: 1669 · **Open issues**: 26 · **Commits**: 1916
+- **Releases**: 30 · **Merged PRs**: 1457 · **Open PRs**: 74 · **Closed issues**: 1669 · **Open issues**: 27 · **Commits**: 1916
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 1 | 180 | 57 | 34 | 10 | 190 |
-| last60d | 2026-10-03 | 1 | 230 | 58 | 59 | 16 | 239 |
-| 90d | 2026-09-03 | 2 | 324 | 59 | 73 | 20 | 320 |
-| last180d | 2026-06-05 | 7 | 534 | 60 | 146 | 22 | 538 |
-| 360d | 2025-12-07 | 9 | 789 | 60 | 306 | 23 | 791 |
-| last720d | 2024-12-12 | 10 | 910 | 60 | 421 | 23 | 920 |
+| 30d | 2026-11-04 | 1 | 175 | 68 | 33 | 10 | 190 |
+| last60d | 2026-10-05 | 1 | 225 | 72 | 59 | 17 | 239 |
+| 90d | 2026-09-05 | 2 | 317 | 73 | 72 | 21 | 320 |
+| last180d | 2026-06-07 | 7 | 533 | 74 | 146 | 23 | 538 |
+| 360d | 2025-12-09 | 9 | 790 | 74 | 306 | 24 | 791 |
+| last720d | 2024-12-14 | 10 | 907 | 74 | 420 | 24 | 909 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [maigret_standalone.exe](https://github.com/soxoj/maigret/releases/download/v0.6.7/maigret_standalone.exe) | 50.9 MiB | `other` |
-
-## Distribution status
-
-Reported by **11** distros on [repology.org](https://repology.org/project/maigret). **4** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.6.7` | ✅ latest |
-| Nix unstable | `0.6.7` | ✅ latest |
 
 ## Improve this data
 
@@ -89,4 +80,4 @@ Install metadata for maigret lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T21:57:50Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:51:31Z._
