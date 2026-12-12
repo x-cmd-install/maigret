@@ -14,12 +14,12 @@ x install maigret
 
 ## Code insight
 
-Total: **225,378** lines of code across **144** files in the top 5 languages.
+Total: **225,704** lines of code across **146** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 197,754 | 0 | 0 | 4 |
-| Python | 23,054 | 1,351 | 5,113 | 110 |
+| Json | 197,755 | 0 | 0 | 4 |
+| Python | 23,379 | 1,377 | 5,200 | 112 |
 | ReStructuredText | 2,530 | 0 | 1,036 | 19 |
 | Html | 1,078 | 1 | 3,770 | 7 |
 | Svg | 240 | 0 | 12 | 4 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 41,818 · **Forks**: 3,427 · **Open issues**: 1,710 · **Contributors**: 103
+- **Stars**: 41,861 · **Forks**: 3,433 · **Open issues**: 1,711 · **Contributors**: 103
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 1528 · **Open PRs**: 60 · **Closed issues**: 1689 · **Open issues**: 21 · **Commits**: 1987
+- **Releases**: 30 · **Merged PRs**: 1531 · **Open PRs**: 59 · **Closed issues**: 1690 · **Open issues**: 21 · **Commits**: 1990
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 221 | 55 | 38 | 13 | 231 |
-| last60d | 2026-10-12 | 1 | 277 | 58 | 70 | 14 | 287 |
-| 90d | 2026-09-12 | 2 | 349 | 59 | 87 | 14 | 371 |
-| last180d | 2026-06-14 | 7 | 597 | 60 | 156 | 17 | 603 |
-| 360d | 2025-12-16 | 9 | 861 | 60 | 325 | 18 | 862 |
-| last720d | 2024-12-21 | 10 | 968 | 60 | 439 | 18 | 969 |
+| 30d | 2026-11-12 | 1 | 221 | 54 | 36 | 13 | 234 |
+| last60d | 2026-10-13 | 1 | 280 | 57 | 71 | 14 | 290 |
+| 90d | 2026-09-13 | 2 | 350 | 58 | 88 | 14 | 374 |
+| last180d | 2026-06-15 | 7 | 597 | 59 | 156 | 17 | 606 |
+| 360d | 2025-12-17 | 9 | 864 | 59 | 326 | 18 | 865 |
+| last720d | 2024-12-22 | 10 | 971 | 59 | 440 | 18 | 972 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for maigret lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:29:33Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:52:38Z._
