@@ -14,13 +14,13 @@ x install maigret
 
 ## Code insight
 
-Total: **340,725** lines of code across **161** files in the top 5 languages.
+Total: **345,006** lines of code across **163** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 310,537 | 0 | 0 | 4 |
-| Python | 25,618 | 1,480 | 5,778 | 127 |
-| ReStructuredText | 2,530 | 0 | 1,036 | 19 |
+| Json | 314,446 | 0 | 0 | 4 |
+| Python | 25,986 | 1,505 | 5,859 | 129 |
+| ReStructuredText | 2,534 | 0 | 1,036 | 19 |
 | Html | 1,078 | 1 | 3,770 | 7 |
 | Svg | 240 | 0 | 12 | 4 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `nightly-main` (2026-11-21)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-23
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 42,164 · **Forks**: 3,486 · **Open issues**: 1,727 · **Contributors**: 108
+- **Stars**: 42,192 · **Forks**: 3,492 · **Open issues**: 1,731 · **Contributors**: 113
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 1605 · **Open PRs**: 66 · **Closed issues**: 1713 · **Open issues**: 14 · **Commits**: 2063
+- **Releases**: 30 · **Merged PRs**: 1622 · **Open PRs**: 66 · **Closed issues**: 1716 · **Open issues**: 15 · **Commits**: 2080
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 211 | 61 | 37 | 8 | 204 |
-| last60d | 2026-10-24 | 1 | 339 | 64 | 75 | 8 | 343 |
-| 90d | 2026-09-24 | 1 | 397 | 64 | 102 | 8 | 412 |
-| last180d | 2026-06-26 | 7 | 643 | 66 | 177 | 11 | 642 |
-| 360d | 2025-12-28 | 9 | 937 | 66 | 347 | 12 | 938 |
-| last720d | 2025-01-02 | 10 | 1037 | 66 | 462 | 12 | 1040 |
+| 30d | 2026-11-24 | 0 | 222 | 61 | 39 | 9 | 221 |
+| last60d | 2026-10-25 | 1 | 356 | 64 | 77 | 9 | 360 |
+| 90d | 2026-09-25 | 1 | 410 | 64 | 105 | 9 | 429 |
+| last180d | 2026-06-27 | 7 | 658 | 66 | 180 | 12 | 659 |
+| 360d | 2025-12-29 | 9 | 954 | 66 | 350 | 13 | 955 |
+| last720d | 2025-01-03 | 10 | 1054 | 66 | 465 | 13 | 1055 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for maigret lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T05:52:05Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:04:23Z._
