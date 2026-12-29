@@ -14,9 +14,9 @@
   srcname: maigret
   binname: maigret
   visiblename: maigret
-  version: 0.6.5
-  origversion: 2:0.6.5-2
-  status: outdated
+  version: 0.6.7
+  origversion: 2:0.6.7-1
+  status: newest
   summary: OSINT username checker. Collect a dossier on a person by username from a huge number of sites.
   licenses:
     - MIT
@@ -106,6 +106,18 @@
     - thtrf@proton.me
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: maigret
+  visiblename: maigret
+  version: 0.6.7
+  origversion: null
+  status: newest
+  summary: Tool to collect details about an username
+  maintainers:
+    - mail@fabian-affolter.ch
+    - thtrf@proton.me
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: maigret
   visiblename: maigret
@@ -116,5 +128,17 @@
   maintainers:
     - mail@fabian-affolter.ch
     - thtrf@proton.me
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: maigret
+  binname: maigret
+  visiblename: maigret
+  version: 0.6.7
+  origversion: 0.6.7-1
+  status: newest
+  summary: Collect a dossier on a person by username from thousands of sites
+  maintainers:
+    - lapsus@aur
   licenses:
     - MIT
