@@ -14,12 +14,12 @@ x install maigret
 
 ## Code insight
 
-Total: **370,862** lines of code across **182** files in the top 5 languages.
+Total: **372,104** lines of code across **188** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 337,142 | 0 | 0 | 4 |
-| Python | 29,147 | 1,653 | 6,679 | 148 |
+| Json | 337,993 | 0 | 0 | 4 |
+| Python | 29,534 | 1,674 | 6,788 | 154 |
 | ReStructuredText | 2,534 | 0 | 1,036 | 19 |
 | Html | 1,077 | 1 | 3,770 | 7 |
 | Svg | 240 | 0 | 12 | 4 |
@@ -43,42 +43,33 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `nightly-main` (2026-11-21)
-- **Last commit**: 2026-12-28
+- **Last commit**: 2026-12-30
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 42,321 · **Forks**: 3,525 · **Open issues**: 1,749 · **Contributors**: 126
+- **Stars**: 42,397 · **Forks**: 3,534 · **Open issues**: 1,740 · **Contributors**: 129
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 1682 · **Open PRs**: 79 · **Closed issues**: 1719 · **Open issues**: 30 · **Commits**: 2140
+- **Releases**: 30 · **Merged PRs**: 1591 · **Open PRs**: 37 · **Closed issues**: 1717 · **Open issues**: 23 · **Commits**: 2165
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 235 | 74 | 35 | 23 | 223 |
-| last60d | 2026-10-30 | 1 | 409 | 76 | 75 | 24 | 414 |
-| 90d | 2026-09-30 | 1 | 462 | 77 | 106 | 24 | 465 |
-| last180d | 2026-07-02 | 6 | 710 | 79 | 178 | 27 | 705 |
-| 360d | 2026-01-03 | 9 | 1016 | 79 | 353 | 28 | 1015 |
-| last720d | 2025-01-08 | 10 | 1115 | 79 | 468 | 28 | 1115 |
+| 30d | 2026-11-30 | 0 | 174 | 32 | 44 | 16 | 244 |
+| last60d | 2026-10-31 | 1 | 316 | 34 | 73 | 17 | 435 |
+| 90d | 2026-10-01 | 1 | 368 | 35 | 104 | 17 | 486 |
+| last180d | 2026-07-03 | 6 | 617 | 37 | 175 | 20 | 726 |
+| 360d | 2026-01-04 | 9 | 925 | 37 | 351 | 21 | 1036 |
+| last720d | 2025-01-09 | 10 | 1024 | 37 | 466 | 21 | 1140 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [maigret_standalone.exe](https://github.com/soxoj/maigret/releases/download/v0.6.7/maigret_standalone.exe) | 50.9 MiB | `other` |
-
-## Distribution status
-
-Reported by **13** distros on [repology.org](https://repology.org/project/maigret). **7** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.6.7` | ✅ latest |
-| Nix unstable | `0.6.7` | ✅ latest |
 
 ## Improve this data
 
@@ -89,4 +80,4 @@ Install metadata for maigret lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:07:18Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:08:41Z._
