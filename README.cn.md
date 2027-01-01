@@ -2,7 +2,7 @@
 
 [English version](./README.md)
 
-🕵️‍♂️ Collect a dossier on a person by username from 6K websites
+🕵️‍♂️ Collect a dossier on a person by username from 30K websites
 
 [![x-cmd/install — maigret Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/maigret.svg?lang=zh)](https://x-cmd.com/install/maigret)
 
@@ -14,13 +14,13 @@ x install maigret
 
 ## 代码洞察
 
-合计: **383,931** 行代码（覆盖前 5 种语言、共 **191** 个文件）。
+合计: **392,322** 行代码（覆盖前 5 种语言、共 **194** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Json | 349,437 | 0 | 0 | 4 |
-| Python | 29,917 | 1,708 | 6,870 | 157 |
-| ReStructuredText | 2,534 | 0 | 1,036 | 19 |
+| Json | 357,391 | 0 | 0 | 4 |
+| Python | 30,345 | 1,716 | 6,963 | 160 |
+| ReStructuredText | 2,540 | 0 | 1,037 | 19 |
 | Html | 1,077 | 1 | 3,770 | 7 |
 | Svg | 240 | 0 | 12 | 4 |
 
@@ -42,34 +42,34 @@ x install maigret
 
 ## 发布
 
-- **最新版本**: `nightly-main` (2026-11-21)
-- **最近提交**: 2026-12-30
+- **最新版本**: `nightly-main` (2026-12-31)
+- **最近提交**: 2026-12-31
 - **Release 含资产**: 1 个
 
 ## 流行度
 
-- **Star**: 42,548 · **Fork**: 3,551 · **开放 issue**: 1,756 · **贡献者**: 129
+- **Star**: 43,110 · **Fork**: 3,585 · **开放 issue**: 1,764 · **贡献者**: 131
 
 ## 累计统计
 
-- **发布数**: 30 · **已合并 PR**: 1604 · **开放 PR**: 43 · **已关闭 issue**: 1719 · **开放 issue**: 37 · **提交数**: 2178
+- **发布数**: 31 · **已合并 PR**: 1625 · **开放 PR**: 68 · **已关闭 issue**: 1725 · **开放 issue**: 39 · **提交数**: 2199
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 178 | 38 | 43 | 30 | 257 |
-| last60d | 2026-11-01 | 1 | 328 | 40 | 75 | 31 | 448 |
-| 90d | 2026-10-02 | 1 | 380 | 41 | 106 | 31 | 499 |
-| last180d | 2026-07-04 | 6 | 627 | 43 | 177 | 34 | 739 |
-| 360d | 2026-01-05 | 9 | 938 | 43 | 352 | 35 | 1049 |
-| last720d | 2025-01-10 | 10 | 1037 | 43 | 468 | 35 | 1153 |
+| 30d | 2026-12-02 | 1 | 198 | 63 | 48 | 32 | 278 |
+| last60d | 2026-11-02 | 2 | 347 | 65 | 80 | 33 | 469 |
+| 90d | 2026-10-03 | 2 | 400 | 66 | 111 | 33 | 520 |
+| last180d | 2026-07-05 | 7 | 645 | 68 | 181 | 36 | 760 |
+| 360d | 2026-01-06 | 10 | 958 | 68 | 358 | 37 | 1070 |
+| last720d | 2025-01-11 | 11 | 1058 | 68 | 474 | 37 | 1174 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [maigret_standalone.exe](https://github.com/soxoj/maigret/releases/download/v0.6.7/maigret_standalone.exe) | 50.9 MiB | `other` |
+| [maigret_standalone.exe](https://github.com/soxoj/maigret/releases/download/v0.6.8/maigret_standalone.exe) | 52.2 MiB | `other` |
 
 ## 改进这些数据
 
@@ -80,4 +80,4 @@ maigret 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T06:15:00Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T06:40:19Z._

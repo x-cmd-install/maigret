@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-🕵️‍♂️ Collect a dossier on a person by username from 6K websites
+🕵️‍♂️ Collect a dossier on a person by username from 30K websites
 
 [![x-cmd/install — maigret Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/maigret.svg)](https://x-cmd.com/install/maigret)
 
@@ -14,13 +14,13 @@ x install maigret
 
 ## Code insight
 
-Total: **383,931** lines of code across **191** files in the top 5 languages.
+Total: **392,322** lines of code across **194** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 349,437 | 0 | 0 | 4 |
-| Python | 29,917 | 1,708 | 6,870 | 157 |
-| ReStructuredText | 2,534 | 0 | 1,036 | 19 |
+| Json | 357,391 | 0 | 0 | 4 |
+| Python | 30,345 | 1,716 | 6,963 | 160 |
+| ReStructuredText | 2,540 | 0 | 1,037 | 19 |
 | Html | 1,077 | 1 | 3,770 | 7 |
 | Svg | 240 | 0 | 12 | 4 |
 
@@ -42,34 +42,34 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `nightly-main` (2026-11-21)
-- **Last commit**: 2026-12-30
+- **Latest**: `nightly-main` (2026-12-31)
+- **Last commit**: 2026-12-31
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 42,548 · **Forks**: 3,551 · **Open issues**: 1,756 · **Contributors**: 129
+- **Stars**: 43,110 · **Forks**: 3,585 · **Open issues**: 1,764 · **Contributors**: 131
 
 ## Totals (cumulative)
 
-- **Releases**: 30 · **Merged PRs**: 1604 · **Open PRs**: 43 · **Closed issues**: 1719 · **Open issues**: 37 · **Commits**: 2178
+- **Releases**: 31 · **Merged PRs**: 1625 · **Open PRs**: 68 · **Closed issues**: 1725 · **Open issues**: 39 · **Commits**: 2199
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 178 | 38 | 43 | 30 | 257 |
-| last60d | 2026-11-01 | 1 | 328 | 40 | 75 | 31 | 448 |
-| 90d | 2026-10-02 | 1 | 380 | 41 | 106 | 31 | 499 |
-| last180d | 2026-07-04 | 6 | 627 | 43 | 177 | 34 | 739 |
-| 360d | 2026-01-05 | 9 | 938 | 43 | 352 | 35 | 1049 |
-| last720d | 2025-01-10 | 10 | 1037 | 43 | 468 | 35 | 1153 |
+| 30d | 2026-12-02 | 1 | 198 | 63 | 48 | 32 | 278 |
+| last60d | 2026-11-02 | 2 | 347 | 65 | 80 | 33 | 469 |
+| 90d | 2026-10-03 | 2 | 400 | 66 | 111 | 33 | 520 |
+| last180d | 2026-07-05 | 7 | 645 | 68 | 181 | 36 | 760 |
+| 360d | 2026-01-06 | 10 | 958 | 68 | 358 | 37 | 1070 |
+| last720d | 2025-01-11 | 11 | 1058 | 68 | 474 | 37 | 1174 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [maigret_standalone.exe](https://github.com/soxoj/maigret/releases/download/v0.6.7/maigret_standalone.exe) | 50.9 MiB | `other` |
+| [maigret_standalone.exe](https://github.com/soxoj/maigret/releases/download/v0.6.8/maigret_standalone.exe) | 52.2 MiB | `other` |
 
 ## Improve this data
 
@@ -80,4 +80,4 @@ Install metadata for maigret lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:14:59Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:40:18Z._
